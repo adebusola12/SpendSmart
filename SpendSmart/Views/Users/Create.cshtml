@@ -9,19 +9,19 @@
 <form asp-action="Create">
     <div class="form-group">
         <label asp-for="Name"></label>
-        <input asp-for="Name" class="form-control" />
+        <input asp-for="Name" required class="form-control" />
         <span asp-validation-for="Name" class="text-danger"></span>
     </div>
 
     <div class="form-group">
         <label asp-for="Age"></label>
-        <input asp-for="Age" class="form-control" />
+        <input asp-for="Age" required class="form-control" type="number"/>
         <span asp-validation-for="Age" class="text-danger"></span>
     </div>
 
     <div class="form-group">
         <label asp-for="Address"></label>
-        <input asp-for="Address" class="form-control" />
+        <input asp-for="Address" required class="form-control" />
         <span asp-validation-for="Address" class="text-danger"></span>
     </div>
 

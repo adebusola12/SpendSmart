@@ -1,6 +1,8 @@
-using System.Diagnostics;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.EntityFrameworkCore;
 using SpendSmart.Models;
+using System.Diagnostics;
 
 namespace SpendSmart.Controllers
 {
@@ -18,12 +20,17 @@ namespace SpendSmart.Controllers
 
         public IActionResult Index()
         {
-            return View();
+            var expenses = _context.Expenses
+                           .Include(e => e.User)
+                           .ToList();
+            return View(expenses);
         }
 
         public IActionResult Expenses()
         {
-            var expenses = _context.Expenses.ToList();
+            var expenses = _context.Expenses
+                            .Include(e => e.User)
+                            .ToList();
 
             // Sum all the expense values
             var totalExpenses = expenses.Sum(x => x.Value);
@@ -35,48 +42,78 @@ namespace SpendSmart.Controllers
             return View(expenses ?? new List<Expense>());
         }
 
-        public IActionResult CreateEditExpense(int? id)
+
+        public IActionResult CreateEditExpenseForm(int? id)
         {
+            ViewBag.Users = new SelectList(_context.Users, "UserId", "Name");
+
             if (id != null)
             {
-                // Example: load the expense for editing
-                var expense = _context.Expenses.FirstOrDefault(e => e.Id == id);
-                if (expense == null)
+                var expenseInDb = _context.Expenses.SingleOrDefault(e => e.Id == id);
+                if (expenseInDb == null)
                 {
-                    return NotFound(); 
+                    return NotFound();
                 }
-                return View(expense); 
+                return View("CreateEditExpense", expenseInDb);
             }
 
-            // If id is null, it means "create new expense"
-            return View(new Expense());
+            return View("CreateEditExpense", new Expense());
         }
+
+
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult CreateEditExpense(Expense model)
+        {
+            Console.WriteLine($"🟢 POST Triggered: Id={model.Id}, UserId={model.UserId}, Value={model.Value}, Desc={model.Description}");
+
+            // ... [Your existing POST logic is fine here] ...
+            if (!ModelState.IsValid)
+            {
+                ViewBag.Users = new SelectList(_context.Users, "UserId", "Name", model.UserId);
+                return View("CreateEditExpense", model);
+            }
+
+            if (model.UserId == 0)
+            {
+                ModelState.AddModelError("UserId", "Please select a user.");
+                ViewBag.Users = new SelectList(_context.Users, "UserId", "Name", model.UserId);
+                return View("CreateEditExpense", model);
+            }
+
+            if (model.Id == 0)
+            {
+                _context.Expenses.Add(model);
+            }
+            else
+            {
+                _context.Expenses.Update(model);
+            }
+
+            _context.SaveChanges();
+            Console.WriteLine("✅ Expense Saved Successfully!");
+            return RedirectToAction("Expenses");
+        }
+
 
 
         public IActionResult DeleteExpense(int id)
         {
-            var expenseInDb = _context.Expenses.SingleOrDefault(expense => expense.Id == id);
-            _context.Expenses.Remove(expenseInDb);
-            _context.SaveChanges();
-            return RedirectToAction("Expenses"); 
-        }
-        public IActionResult CreateEditExpenseForm(Expense model)
-        {
-            if(model.Id == 0)
-            {
-                //create
-                _context.Expenses.Add(model);
+            var expenseInDb = _context.Expenses.SingleOrDefault(e => e.Id == id);
 
-            }else
+            if (expenseInDb != null)
             {
-                //editing
-                _context.Expenses.Update(model);
-            }
-
+                _context.Expenses.Remove(expenseInDb);
                 _context.SaveChanges();
+            }
 
             return RedirectToAction("Expenses");
         }
+
+
+
+
         public IActionResult Privacy()
         {
             return View();

@@ -6,52 +6,37 @@
 <div class="text-center">
     <h1 class="display-4">Expenses</h1>
     <br />
-    <hr/>
-    <h3><strong>Total expenses:&#8358 @ViewBag.TotalExpenses</strong></h3>
-    <br/>
+    <hr />
+    <h3><strong>Total expenses: &#8358;@ViewBag.TotalExpenses</strong></h3>
+    <br />
+
+    <a asp-action="CreateEditExpenseForm" asp-controller="Home" class="btn btn-success mb-3">
+        Create New Expense
+    </a>
+
     <table class="table">
         <thead>
             <tr>
-                <th>
-                    Id
-                </th>
-                <th>
-                    Value
-                </th>
-                <th>
-                   Description
-                </th>
-                <th>
-                    Actions
-                </th>
+                <th>Id</th>
+                <th>Value</th>
+                <th>Description</th>
+                <th>User</th>
+                <th>Actions</th>
             </tr>
-
         </thead>
         <tbody>
-            @{
-                foreach (var expense in Model)
-                {
-                    <tr>
-
+            @foreach (var expense in Model)
+            {
+                <tr>
+                    <td>@expense.Id</td>
+                    <td>&#8358;@expense.Value</td>
+                    <td>@expense.Description</td>
+                    <td>@expense.User?.Name</td>
                     <td>
-                        @expense.Id
+                        <a asp-action="CreateEditExpense" asp-controller="Home" asp-route-id="@expense.Id">Edit</a> |
+                        <a asp-action="DeleteExpense" asp-controller="Home" asp-route-id="@expense.Id">Delete</a>
                     </td>
-                    <td>
-                            &#8358;@expense.Value
-                    </td>
-                    <td>
-                        @expense.Description
-                    </td>
-                    <td>
-                        <a asp-action="CreateEditExpense" asp-route-id="@expense.Id">Edit</a>
-                        <a asp-action="DeleteExpense" asp-route-id="@expense.Id">Delete</a>
-                    </td>
-
-
-                    </tr>
-                }
-
-                
+                </tr>
             }
         </tbody>
     </table>
