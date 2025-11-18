@@ -7,16 +7,8 @@
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\home\\expenses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,20 +19,64 @@
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\users\\totalexpensesperuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\users\\totalexpensesperuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\models\\spendsmartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\models\\spendsmartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\models\\userexpensetotalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\models\\userexpensetotalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\migrations\\spendsmartdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,10 +91,6 @@
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\migrations\\20251107030742_adduseridtoexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\models\\spendsmartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\models\\spendsmartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|c:\\users\\user1\\source\\repos\\spendsmart\\spendsmart\\spendsmart.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{5904F4E2-B329-4B20-B224-9407A5A0D392}|SpendSmart\\SpendSmart.csproj|solutionrelative:spendsmart\\spendsmart.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
@@ -70,7 +102,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 15,
           "Children": [
             {
               "$type": "Bookmark",
@@ -78,7 +110,103 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
+              "Title": "TotalExpensesPerUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\TotalExpensesPerUser.cshtml",
+              "RelativeDocumentMoniker": "SpendSmart\\Views\\Users\\TotalExpensesPerUser.cshtml",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\TotalExpensesPerUser.cshtml",
+              "RelativeToolTip": "SpendSmart\\Views\\Users\\TotalExpensesPerUser.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T04:14:54.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserExpenseTotalViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\UserExpenseTotalViewModel.cs",
+              "RelativeDocumentMoniker": "SpendSmart\\Models\\UserExpenseTotalViewModel.cs",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\UserExpenseTotalViewModel.cs",
+              "RelativeToolTip": "SpendSmart\\Models\\UserExpenseTotalViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:49:01.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "SpendSmart\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "SpendSmart\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-17T01:48:32.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SpendSmart\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SpendSmart\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T00:42:53.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "SpendSmart\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "SpendSmart\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T23:26:16.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "SpendSmart\\Views\\Users\\Details.cshtml",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "SpendSmart\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T23:25:01.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SpendSmart\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "SpendSmart\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAABkAAAAAAADR1zQgwCkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T23:24:22.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SpendSmart\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "SpendSmart\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAA+GX5vxwAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T23:24:18.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "SpendSmart\\Views\\Shared\\_Layout.cshtml",
@@ -86,12 +214,11 @@
               "RelativeToolTip": "SpendSmart\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-10T10:35:03.606Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-10T10:35:03.606Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "SpendSmart\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -103,7 +230,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 19,
               "Title": "SpendSmartDbContextModelSnapshot.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Migrations\\SpendSmartDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Migrations\\SpendSmartDbContextModelSnapshot.cs",
@@ -115,7 +242,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 21,
               "Title": "20251107030742_AddUserIdToExpense.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Migrations\\20251107030742_AddUserIdToExpense.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Migrations\\20251107030742_AddUserIdToExpense.cs",
@@ -127,25 +254,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 5,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Create.cshtml",
               "RelativeDocumentMoniker": "SpendSmart\\Views\\Users\\Create.cshtml",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Users\\Create.cshtml",
               "RelativeToolTip": "SpendSmart\\Views\\Users\\Create.cshtml",
-              "ViewState": "AgIAAAUAAAAAAFSecy0nwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAABY14wDwBgAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-06T12:44:02.879Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "SpendSmart\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "SpendSmart\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-06T12:42:48.453Z"
             },
@@ -157,40 +284,39 @@
               "RelativeDocumentMoniker": "SpendSmart\\Views\\Home\\Expenses.cshtml",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Home\\Expenses.cshtml",
               "RelativeToolTip": "SpendSmart\\Views\\Home\\Expenses.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-06T02:54:18.585Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "CreateEditExpense.cshtml",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Home\\CreateEditExpense.cshtml",
               "RelativeDocumentMoniker": "SpendSmart\\Views\\Home\\CreateEditExpense.cshtml",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Views\\Home\\CreateEditExpense.cshtml",
               "RelativeToolTip": "SpendSmart\\Views\\Home\\CreateEditExpense.cshtml",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-06T02:52:54.694Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-06T02:52:54.694Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "SpendSmart\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAswHAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "SpendSmart\\Controllers\\HomeController.cs*",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowFwAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-06T02:21:09.297Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 20,
               "Title": "20251106021846_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Migrations\\20251106021846_InitialCreate.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Migrations\\20251106021846_InitialCreate.cs",
@@ -202,58 +328,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Expense.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\Expense.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Models\\Expense.cs",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\Expense.cs",
               "RelativeToolTip": "SpendSmart\\Models\\Expense.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T01:44:01.827Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-06T01:44:01.827Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\User.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Models\\User.cs",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\User.cs",
               "RelativeToolTip": "SpendSmart\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T01:44:07.754Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-06T01:44:07.754Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 8,
               "Title": "SpendSmartDbContext.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\SpendSmartDbContext.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Models\\SpendSmartDbContext.cs",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Models\\SpendSmartDbContext.cs",
               "RelativeToolTip": "SpendSmart\\Models\\SpendSmartDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-06T01:44:04.989Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "UsersController.cs",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "SpendSmart\\Controllers\\UsersController.cs",
               "ToolTip": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\Controllers\\UsersController.cs",
               "RelativeToolTip": "SpendSmart\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAAIYAAAAAAAAAAAAowJwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAHoAAAAAAADvo7b/v48AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T01:43:30.991Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-06T01:43:30.991Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 22,
               "Title": "SpendSmart.csproj",
               "DocumentMoniker": "C:\\Users\\USER1\\source\\repos\\SpendSmart\\SpendSmart\\SpendSmart.csproj",
               "RelativeDocumentMoniker": "SpendSmart\\SpendSmart.csproj",

@@ -1,0 +1,29 @@
+﻿@model SpendSmart.Models.User
+
+@{
+    ViewData["Title"] = "User Expenses";
+}
+
+<h2>Expenses for @Model.Name</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Value(₦)</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var expense in Model.Expenses)
+        {
+            <tr>
+                <td>@expense.Id</td>
+                <td>₦@expense.Value.ToString("N2")</td>
+                <td>@expense.Description</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Index" class="btn btn-primary">Back to Users</a>

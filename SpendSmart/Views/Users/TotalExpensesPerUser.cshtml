@@ -1,0 +1,27 @@
+﻿@model IEnumerable<SpendSmart.Models.UserExpenseTotalViewModel>
+
+<h2>Total Expenses Per User</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>User</th>
+            <th>Total Expense</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.UserName</td>
+                <td>
+                    ₦@item.TotalExpense.ToString("N2")
+                </td> <!-- Formats as currency -->
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div>
+    <a asp-action="Index" class="btn btn-secondary">Back to Users</a>
+</div>

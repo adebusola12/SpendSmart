@@ -43,7 +43,7 @@ namespace SpendSmart.Controllers
         }
 
 
-        public IActionResult CreateEditExpenseForm(int? id)
+        public IActionResult CreateEditExpense(int? id)
         {
             ViewBag.Users = new SelectList(_context.Users, "UserId", "Name");
 
@@ -64,9 +64,9 @@ namespace SpendSmart.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public IActionResult CreateEditExpense(Expense model)
+        public IActionResult CreateEditExpenseForm(Expense model)
         {
-            Console.WriteLine($"🟢 POST Triggered: Id={model.Id}, UserId={model.UserId}, Value={model.Value}, Desc={model.Description}");
+            Console.WriteLine($" POST Triggered: Id={model.Id}, UserId={model.UserId}, Value={model.Value}, Desc={model.Description}");
 
             // ... [Your existing POST logic is fine here] ...
             if (!ModelState.IsValid)
@@ -85,14 +85,16 @@ namespace SpendSmart.Controllers
             if (model.Id == 0)
             {
                 _context.Expenses.Add(model);
+                TempData["Success"] = "Expense added successfully!";
             }
             else
             {
                 _context.Expenses.Update(model);
+                TempData["Success"] = "Expense updated successfully!";
             }
 
             _context.SaveChanges();
-            Console.WriteLine("✅ Expense Saved Successfully!");
+            Console.WriteLine(" Expense Saved Successfully!");
             return RedirectToAction("Expenses");
         }
 

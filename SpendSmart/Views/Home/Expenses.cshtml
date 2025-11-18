@@ -3,6 +3,14 @@
 }
 @model List<Expense>
 
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
 <div class="text-center">
     <h1 class="display-4">Expenses</h1>
     <br />
@@ -10,7 +18,7 @@
     <h3><strong>Total expenses: &#8358;@ViewBag.TotalExpenses</strong></h3>
     <br />
 
-    <a asp-action="CreateEditExpenseForm" asp-controller="Home" class="btn btn-success mb-3">
+    <a asp-action="CreateEditExpense" asp-controller="Home" class="btn btn-success mb-3">
         Create New Expense
     </a>
 
@@ -33,8 +41,8 @@
                     <td>@expense.Description</td>
                     <td>@expense.User?.Name</td>
                     <td>
-                        <a asp-action="CreateEditExpense" asp-controller="Home" asp-route-id="@expense.Id">Edit</a> |
-                        <a asp-action="DeleteExpense" asp-controller="Home" asp-route-id="@expense.Id">Delete</a>
+                        <a class="btn btn-primary" asp-action="CreateEditExpense" asp-controller="Home" asp-route-id="@expense.Id">Edit</a> 
+                        <a class="btn btn-warning" asp-action="DeleteExpense" asp-controller="Home" asp-route-id="@expense.Id">Delete</a>
                     </td>
                 </tr>
             }
